@@ -1,6 +1,8 @@
 # 🚗 Remote-Controlled Robotic Car Using Bluetooth Communication with Smartphone Interface
-A remote-controlled robotic car that can be operated wirelessly using Bluetooth communication and a smartphone interface. This project was developed as part of our Semester 5 Mini Project to explore embedded systems, Bluetooth communication, and motor control.
-The project demonstrates wireless communication and motor control using an Arduino, Bluetooth module, and motor driver. A smartphone sends movement commands through Bluetooth to the module connected to the Arduino. The Arduino processes these commands and controls the motors accordingly.
+A remote-controlled robotic car that can be operated wirelessly using Bluetooth communication and a smartphone interface. 
+This project was developed as part of our Semester 5 Mini Project to explore embedded systems, Bluetooth communication, and motor control.
+The project demonstrates wireless communication and motor control using an Arduino, Bluetooth module, and motor driver. 
+A smartphone sends movement commands through Bluetooth to the module connected to the Arduino. The Arduino processes these commands and controls the motors accordingly.
 The car can perform basic movements such as:
 ⬆️ Forward
 ⬇️ Backward
@@ -131,11 +133,6 @@ The project can be further improved by adding:
 * 🎙️ Voice-controlled movement
 * 🤖 Autonomous driving mode
 * 🔋 Battery-level monitoring
-
-## 👩‍💻 Team
-**Project:** Remote-Controlled Robotic Car Using Bluetooth Communication with Smartphone Interface
-**Project Type:** Semester 5 Mini Project
-**Domain:** Embedded Systems / Wireless Communication
 
 ## 📚 Learning Outcomes
 Through this project, we learned:
